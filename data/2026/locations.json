@@ -389,15 +389,15 @@
     "index": 55,
     "name": "Goa, India",
     "lat": 15.250526,
-    "lng": 73.920891,
-    "current": true
+    "lng": 73.920891
   },
   {
     "id": "None",
     "index": 56,
     "name": "Mumbai, India",
     "lat": 19.07609,
-    "lng": 72.877426
+    "lng": 72.877426,
+    "current": true
   },
   {
     "id": 174,
