@@ -1,6 +1,6 @@
 {
   "title": "2026",
-  "generated_at": "2026-12-01T02:49:34Z",
+  "generated_at": "2026-12-05T01:38:14Z",
   "locations": [
     {
       "id": "None",
@@ -2407,15 +2407,15 @@
       "name": "Mumbai, India",
       "lat": 19.07609,
       "lng": 72.877426,
-      "current": true,
       "posts": []
     },
     {
       "id": 174,
       "index": 57,
       "name": "Bali, Indonesia",
-      "lat": -8.409518,
-      "lng": 115.188919,
+      "lat": -8.339914,
+      "lng": 115.664234,
+      "current": true,
       "posts": []
     },
     {
