@@ -403,15 +403,15 @@
     "index": 57,
     "name": "Bali, Indonesia",
     "lat": -8.339914,
-    "lng": 115.664234,
-    "current": true
+    "lng": 115.664234
   },
   {
     "id": "None",
     "index": 58,
     "name": "Raja Ampat, Indonesia",
     "lat": -0.2333,
-    "lng": 130.5167
+    "lng": 130.5167,
+    "current": true
   },
   {
     "id": "None",
