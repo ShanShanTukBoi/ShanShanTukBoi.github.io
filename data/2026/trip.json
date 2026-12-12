@@ -1,6 +1,6 @@
 {
   "title": "2026",
-  "generated_at": "2026-12-12T00:26:13Z",
+  "generated_at": "2026-12-12T00:34:58Z",
   "locations": [
     {
       "id": "None",
@@ -2469,6 +2469,19 @@
             "https://imgur.com/9cpiSPW.jpeg"
           ],
           "date": "2026-12-12T00:26:04Z"
+        },
+        {
+          "id": 199,
+          "username": "graciemq",
+          "title": "Balinese cooking class",
+          "text": "",
+          "photos": [
+            "https://imgur.com/YoivRTZ.jpeg",
+            "https://imgur.com/MGABmZ6.jpeg",
+            "https://imgur.com/Wuhza5J.jpeg",
+            "https://imgur.com/4KNCkLB.jpeg"
+          ],
+          "date": "2026-12-12T00:34:50Z"
         }
       ]
     },
