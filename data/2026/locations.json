@@ -410,14 +410,14 @@
     "index": 58,
     "name": "Raja Ampat, Indonesia",
     "lat": -0.2333,
-    "lng": 130.5167,
-    "current": true
+    "lng": 130.5167
   },
   {
     "id": "None",
     "index": 59,
     "name": "Melbourne, Australia",
     "lat": -37.8136,
-    "lng": 144.9631
+    "lng": 144.9631,
+    "current": true
   }
 ]
