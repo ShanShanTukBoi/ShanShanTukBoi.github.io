@@ -1,6 +1,6 @@
 {
   "title": "2026",
-  "generated_at": "2026-12-20T22:27:23Z",
+  "generated_at": "2026-12-24T22:53:04Z",
   "locations": [
     {
       "id": "None",
@@ -2504,7 +2504,6 @@
       "name": "Raja Ampat, Indonesia",
       "lat": -0.2333,
       "lng": 130.5167,
-      "current": true,
       "posts": [
         {
           "id": 201,
@@ -2618,6 +2617,7 @@
       "name": "Melbourne, Australia",
       "lat": -37.8136,
       "lng": 144.9631,
+      "current": true,
       "posts": []
     }
   ]
