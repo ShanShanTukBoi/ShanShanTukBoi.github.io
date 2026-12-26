@@ -68,6 +68,7 @@ body:
     - Mumbai, India
     - Bali, Indonesia
     - Raja Ampat, Indonesia
+    - Shepparton, Australia
     - Melbourne, Australia
   validations:
     required: true
